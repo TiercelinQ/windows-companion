@@ -1,16 +1,27 @@
 {
   "permissions": {
-    "allow": ["Bash(npm:*)", "Bash(npx:*)", "Bash(node:*)", "Read", "Write", "Edit"],
+    "allow": [
+      "Bash(npm run lint:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm test:*)",
+      "Read",
+      "Write",
+      "Edit"
+    ],
     "deny": [
       "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/secrets/**)",
       "Write(**/.env)",
       "Write(**/.env.*)",
       "Edit(**/.env)",
       "Edit(**/.env.*)",
+      "Edit(**/secrets/**)",
       "Write(**/secrets/**)",
       "Write(**/node_modules/**)",
       "Write(**/out/**)",
-      "Write(**/release/**)",
+      "Write(release/**)",
       "Write(**/dist/**)"
     ]
   },
